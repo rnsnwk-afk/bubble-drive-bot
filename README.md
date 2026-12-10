@@ -101,3 +101,7 @@ bot/
 webapp/                index.html, static/app.css, static/app.js
 tools/banner.html      исходник баннера для /start
 ```
+
+---
+
+<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
