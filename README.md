@@ -8,9 +8,9 @@
 
 </div>
 
-<p align="center"><a href="https://t.me/TonLeaseBot"><img src="https://img.shields.io/badge/Живое_демо-@TonLeaseBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+<p align="center"><a href="https://t.me/BubbleDriveBot"><img src="https://img.shields.io/badge/Живое_демо-@BubbleDriveBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
 
-<p align="center"><b>Попробовать:</b> <a href="https://t.me/TonLeaseBot">@TonLeaseBot</a>. Пришли боту любой файл или открой Mini App кнопкой меню. Premium можно включить демо-кнопкой без оплаты.</p>
+<p align="center"><b>Попробовать:</b> <a href="https://t.me/BubbleDriveBot">@BubbleDriveBot</a>. Пришли боту любой файл или открой Mini App кнопкой меню. Premium можно включить демо-кнопкой без оплаты.</p>
 
 <p align="center"><img src="docs/banner.png" width="720" alt="banner"></p>
 
