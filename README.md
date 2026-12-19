@@ -1,24 +1,26 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(max-width: 576px)" srcset="docs/readme/compact.svg">
+    <img src="docs/readme/cover.svg" width="100%" alt="Bubble Drive — Файлы и папки в Telegram">
+  </picture>
+</p>
 
-# Bubble Drive
+<p align="center">
+  <a href="https://t.me/BubbleDriveBot"><img src="docs/readme/demo-sky.svg" alt="Демо" width="105"></a> &nbsp;
+  <a href="#start"><img src="docs/readme/start.svg" alt="Запуск" width="112"></a>
+</p>
 
-**Облачное хранилище на серверах Telegram: папки, поиск, ссылки, Premium и ключ восстановления аккаунта.**
+<p align="center"><strong>Облачное хранилище на серверах Telegram: папки, поиск, ссылки, Premium и ключ восстановления аккаунта.</strong></p>
 
-[![tests](https://github.com/rnsnwk-afk/bubble-drive-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-drive-bot/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white) ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white) ![Telegram Stars](https://img.shields.io/badge/оплата-Telegram%20Stars-F5B700) ![Mini App](https://img.shields.io/badge/Telegram-Mini%20App-26A5E4) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-
-</div>
-
-<p align="center"><a href="https://t.me/BubbleDriveBot"><img src="https://img.shields.io/badge/Живое_демо-@BubbleDriveBot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="демо"></a></p>
+<p align="center"><sub>Python · aiogram 3 · Telegram Stars · Mini App · SQLite · <a href="LICENSE">MIT</a></sub></p>
 
 <p align="center"><b>Попробовать:</b> <a href="https://t.me/BubbleDriveBot">@BubbleDriveBot</a>. Пришли боту любой файл или открой Mini App кнопкой меню. Premium можно включить демо-кнопкой без оплаты.</p>
 
-<p align="center"><img src="docs/banner.png" width="720" alt="banner"></p>
-
-## Скриншоты
+## <a><img src="docs/readme/folder.svg" width="35" alt="" align="absmiddle"></a>Скриншоты
 
 <p align="center"><img src="docs/screens.png" width="100%" alt="Mini App"></p>
 
-## Описание
+## <a><img src="docs/readme/folder.svg" width="35" alt="" align="absmiddle"></a>Описание
 
 Бот-облако: кидаешь в чат любые файлы, они раскладываются по папкам, а управление идёт в Mini App. Сами файлы лежат на серверах Telegram, бот хранит только `file_id` и метаданные. Поэтому сохранение мгновенное, размер до 2 ГБ, а диск сервера почти не занят.
 
@@ -60,7 +62,7 @@
 
 Защита: использованный ключ сразу перестаёт работать, и новому аккаунту выдаётся свежий. Старому аккаунту приходит уведомление о переносе. Не больше 5 попыток ввода за 15 минут. Создать новый ключ значит отключить старый.
 
-## Безопасность
+## <a><img src="docs/readme/shield.svg" width="35" alt="" align="absmiddle"></a>Безопасность
 
 - **initData.** Каждый запрос API подписан Telegram (HMAC-SHA256) и проверяется на свежесть. `user_id` берётся только из подписи, а все запросы к базе ограничены этим пользователем. Тесты проверяют, что чужие файлы и папки нельзя увидеть, переименовать, удалить, расшарить или переслать.
 - **Превью.** Тег `<img>` не умеет отправлять заголовки, поэтому превью отдаются по подписанным HMAC ссылкам на 1 час. Подделать ссылку или подставить в неё чужой ID нельзя.
@@ -70,7 +72,9 @@
 - **Ссылки.** Токен из 96 случайных бит, ссылку можно закрыть в любой момент. Бот пишет только тем, кто сам открыл его или ссылку.
 - **Ограничения:** 90 действий в минуту, 500 папок, вложенность до 8 уровней, отправка в чат не чаще раза в 1,5 с.
 
-## Запуск
+<a id="start"></a>
+
+## <a><img src="docs/readme/terminal.svg" width="35" alt="" align="absmiddle"></a>Запуск
 
 ```bash
 pip install -r requirements.txt
@@ -82,7 +86,7 @@ cp .env.example .env        # BOT_TOKEN, ADMIN_IDS
 
 Для продакшена задай свой домен в `WEBAPP_URL` и проксируй его через nginx или caddy с HTTPS на `WEBAPP_PORT`.
 
-## Тесты
+## <a><img src="docs/readme/check.svg" width="35" alt="" align="absmiddle"></a>Тесты
 
 ```bash
 python -m unittest -v tests.test_drive   # 25 тестов: квота, папки, ссылки, ключ восстановления, изоляция, initData, превью, обработчики чата
@@ -102,6 +106,17 @@ webapp/                index.html, static/app.css, static/app.js
 tools/banner.html      исходник баннера для /start
 ```
 
+<details>
+<summary>Баннер проекта</summary>
+
+<p align="center"><img src="docs/banner.png" width="720" alt="Bubble Drive"></p>
+
+</details>
+
 ---
 
-<p align="center">Автор: <b>severom</b> · нужен похожий бот? Пишите в Telegram <a href="https://t.me/cunemu"><b>@cunemu</b></a></p>
+<p align="center">
+  <a href="https://t.me/cunemu"><img src="docs/readme/dm-sky.svg" alt="Написать в Telegram" width="222"></a>
+</p>
+
+[![tests](https://github.com/rnsnwk-afk/bubble-drive-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-drive-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
