@@ -12,7 +12,15 @@
 
 <p align="center"><strong>Облачное хранилище на серверах Telegram: папки, поиск, ссылки, Premium и ключ восстановления аккаунта.</strong></p>
 
-<p align="center"><sub>Python · aiogram 3 · Telegram Stars · Mini App · SQLite · <a href="LICENSE">MIT</a></sub></p>
+<p align="center">
+  <a href="https://github.com/rnsnwk-afk/bubble-drive-bot/actions/workflows/tests.yml"><img src="https://github.com/rnsnwk-afk/bubble-drive-bot/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/aiogram-3.x-2CA5E0?logo=telegram&logoColor=white" alt="aiogram 3">
+  <img src="https://img.shields.io/badge/Telegram_Stars-F5B700?logo=telegram&logoColor=white" alt="Telegram Stars">
+  <img src="https://img.shields.io/badge/Telegram-Mini_App-26A5E4?logo=telegram&logoColor=white" alt="Mini App">
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
+</p>
 
 <p align="center"><b>Попробовать:</b> <a href="https://t.me/BubbleDriveBot">@BubbleDriveBot</a>. Пришли боту любой файл или открой Mini App кнопкой меню. Premium можно включить демо-кнопкой без оплаты.</p>
 
@@ -119,4 +127,4 @@ tools/banner.html      исходник баннера для /start
   <a href="https://t.me/cunemu"><img src="docs/readme/dm-sky.svg" alt="Написать в Telegram" width="222"></a>
 </p>
 
-[![tests](https://github.com/rnsnwk-afk/bubble-drive-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/rnsnwk-afk/bubble-drive-bot/actions/workflows/tests.yml) · [Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
+[Портфолио severom](https://github.com/rnsnwk-afk) · [Лицензия](LICENSE)
